@@ -1,0 +1,9 @@
+node_modules/.cache
+node_modules/
+.next/
+dist/
+out/
+.vercel/
+.env*
+.DS_Store
+Thumbs.db

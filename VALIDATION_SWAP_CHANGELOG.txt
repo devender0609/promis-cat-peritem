@@ -1,0 +1,14 @@
+Domains updated using validation PDFs on this build:
+- Physical Function: replaced with PROMIS SF v2.0 Physical Function 10b (10 items).
+- Pain Interference: replaced with PROMIS v1.0 Pain Interference 8a (8 items).
+- Ability to Participate in Social Roles: replaced with PROMIS v2.0 Ability to Participate in Social Roles and Activities 8a (8 items).
+
+Source PDFs (from /validation.zip):
+- PROMIS SF v2.0 - Physical Function 10b 06-12-2018
+- PROMIS SF v2.0 - Pain Interference 8a 06-12-2018
+- PROMIS SF v2.0 - Ability to Participate in Social Roles and Activities 8a 06-23-2016
+
+Notes:
+- Only question stems were updated; scoring/logic code was left unchanged.
+- Stems were parsed from the PDFs; minor punctuation/spacing normalized.
+- A backup of the original file is saved at app/page.jsx.bak.

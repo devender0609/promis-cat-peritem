@@ -1,0 +1,58 @@
+{
+  "built_at": "Fri Aug 22 19:47:02 2025",
+  "method": "static_affine_with_domain_alpha",
+  "note": "Patient-closer: domain offsets + domain-specific alpha; severity-aware offsets applied in calibration util.",
+  "alpha": 0.9,
+  "domains": {
+    "Physical Function": {
+      "offset": -47.2,
+      "alpha": 0.8,
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": -13.200000000000003
+        },
+        {
+          "x": 70,
+          "y": 18.799999999999997
+        }
+      ]
+    },
+    "Pain Interference": {
+      "offset": 12.0,
+      "alpha": 0.92,
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 43.599999999999994
+        },
+        {
+          "x": 70,
+          "y": 80.4
+        }
+      ]
+    },
+    "Ability to Participate in Social Roles": {
+      "offset": -52.1,
+      "alpha": 0.78,
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": -17.700000000000003
+        },
+        {
+          "x": 70,
+          "y": 13.5
+        }
+      ]
+    },
+    "Anxiety": {
+      "offset": 0.0,
+      "alpha": 0.9
+    },
+    "Depression": {
+      "offset": 0.0,
+      "alpha": 0.9
+    }
+  }
+}
